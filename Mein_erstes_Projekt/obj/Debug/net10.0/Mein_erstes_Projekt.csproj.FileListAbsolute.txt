@@ -1,0 +1,14 @@
+D:\Mein_erstes_Projekt\bin\Debug\net10.0\Mein_erstes_Projekt.exe
+D:\Mein_erstes_Projekt\bin\Debug\net10.0\Mein_erstes_Projekt.deps.json
+D:\Mein_erstes_Projekt\bin\Debug\net10.0\Mein_erstes_Projekt.runtimeconfig.json
+D:\Mein_erstes_Projekt\bin\Debug\net10.0\Mein_erstes_Projekt.dll
+D:\Mein_erstes_Projekt\bin\Debug\net10.0\Mein_erstes_Projekt.pdb
+D:\Mein_erstes_Projekt\obj\Debug\net10.0\Mein_erstes_Projekt.GeneratedMSBuildEditorConfig.editorconfig
+D:\Mein_erstes_Projekt\obj\Debug\net10.0\Mein_erstes_Projekt.AssemblyInfoInputs.cache
+D:\Mein_erstes_Projekt\obj\Debug\net10.0\Mein_erstes_Projekt.AssemblyInfo.cs
+D:\Mein_erstes_Projekt\obj\Debug\net10.0\Mein_erstes_Projekt.csproj.CoreCompileInputs.cache
+D:\Mein_erstes_Projekt\obj\Debug\net10.0\Mein_erstes_Projekt.dll
+D:\Mein_erstes_Projekt\obj\Debug\net10.0\refint\Mein_erstes_Projekt.dll
+D:\Mein_erstes_Projekt\obj\Debug\net10.0\Mein_erstes_Projekt.pdb
+D:\Mein_erstes_Projekt\obj\Debug\net10.0\Mein_erstes_Projekt.genruntimeconfig.cache
+D:\Mein_erstes_Projekt\obj\Debug\net10.0\ref\Mein_erstes_Projekt.dll
